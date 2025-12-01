@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css"> <!-- Optional: Link to your CSS file -->
+    <style>
+        /* Inline styles for simplicity */
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: url('pexels-bt3gl-3894157.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+        }
+        .signup-container {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px;
+            background-color: rgba(13, 228, 38, 0.3); /* Semi-transparent background */
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #060606f7; /* Attractive color */
+            font-size: 28px; /* Adjusted font size */
+        }
+        input[type=email], input[type=tel], input[type=password] {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        button[type=submit] {
+            width: 100%;
+            padding: 15px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        button[type=submit]:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+        <form action="signup_process.php" method="post">
+            <label for="email">Enter your registered email ID:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="phone">Enter your registered phone number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            
+            <label for="new-password">Set new password:</label>
+            <input type="password" id="new-password" name="new-password" required>
+            
+            <label for="confirm-password">Confirm password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required>
+            
+            <button type="submit">Save</button>
+        </form>
+    </div>
+</body>
+</html>

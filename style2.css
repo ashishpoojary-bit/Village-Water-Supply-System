@@ -1,0 +1,267 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: url('pexels-anniroenkae-3435249.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    animation: fadeInBackground 1.5s ease-in-out;
+}
+
+@keyframes fadeInBackground {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1400px;
+    padding: 40px;
+    background-color: rgba(0, 255, 208, 0.216);
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+    animation: slideIn 0.8s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+h2 {
+    color: #e5a205;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    animation: fadeInText 0.8s ease-in-out;
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    animation: fadeInTabs 0.8s ease-in-out;
+}
+
+@keyframes fadeInTabs {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.tab-link {
+    background-color: #e5a205;
+    color: rgb(10, 7, 7);
+    padding: 12px 24px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, border 0.3s ease;
+    border-radius: 10px;
+}
+
+.tab-link:hover {
+    background-color: #42d7f18e;
+    border: 2px solid #ff0000; /* Debugging border for visibility */
+}
+
+.tab-content {
+    display: none;
+    position: relative;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeInContent 0.5s ease;
+}
+
+@keyframes fadeInContent {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tab-content h3 {
+    color: #e5a205;
+    font-size: 24px;
+    margin-bottom: 15px;
+    animation: fadeInText 0.8s ease-in-out;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #f1f1f1a4;
+    border: 1px solid #0f0f04f9;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    animation: slideInForm 0.8s ease-in-out;
+}
+
+@keyframes slideInForm {
+    from {
+        transform: translateX(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+form input[type=text],
+form input[type=email],
+form input[type=file],
+form input[type=password] {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #ece5e5;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input[type=text]:focus,
+form input[type=email]:focus,
+form input[type=file]:focus,
+form input[type=password]:focus {
+    outline: none;
+    border-color: #30bfc9ac;
+    box-shadow: 0 0 5px rgba(48, 191, 201, 0.5);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #090909;
+    font-size: 14px;
+    animation: fadeInLabel 0.5s ease-in-out;
+}
+
+@keyframes fadeInLabel {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+form button[type=submit] {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 20px;
+}
+
+form button[type=submit]:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.back-button {
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    padding: 6px 12px;
+    background-color: #db9614;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #bc3c42;
+    transform: translateY(-2px);
+}
+
+.error-message {
+    color: red;
+    margin-top: 8px;
+    font-size: 12px;
+    animation: fadeInError 0.5s ease-in-out;
+}
+
+@keyframes fadeInError {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .dashboard-container {
+        padding: 20px;
+        animation: none;
+    }
+
+    form {
+        padding: 10px;
+        animation: none;
+    }
+}
